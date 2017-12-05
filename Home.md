@@ -14,3 +14,7 @@
 ### 客户端连接失败，提示 authorization timeout
 
 出现这种情况是因为 frps 所在服务器和 frpc 所在服务器的系统时间相差较大。如果不希望在身份校验时加入系统时间，可以将 frps 配置文件中的 authentication_timeout 设置为 0 来解决这个问题。
+
+### frpc 能否在系统启动阶段无网络时一直等待而不是直接退出？
+
+在 frpc 的配置文件中将 login_fail_exit 设置为 false，则 frpc 启动后会不断尝试连接 frps，直到连接成功，而不是直接退出。
