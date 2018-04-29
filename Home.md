@@ -10,7 +10,7 @@
 
 ### 客户端连接失败，提示 authorization failed
 
-出现这种情况说明鉴权失败，检查 frps 和 frpc 的配置文件中的 privilege_token 是否一致。
+出现这种情况说明鉴权失败，检查 frps 和 frpc 的配置文件中的 token 是否一致。
 
 ### 客户端连接失败，提示 authorization timeout
 
